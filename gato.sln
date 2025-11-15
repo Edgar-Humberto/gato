@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gato", "gato.csproj", "{695DF166-66AB-4A79-A16A-E6EC2EEA7E88}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{695DF166-66AB-4A79-A16A-E6EC2EEA7E88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{695DF166-66AB-4A79-A16A-E6EC2EEA7E88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{695DF166-66AB-4A79-A16A-E6EC2EEA7E88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{695DF166-66AB-4A79-A16A-E6EC2EEA7E88}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {721700A9-42F9-40BE-852C-B627AA434FBF}
+	EndGlobalSection
+EndGlobal
